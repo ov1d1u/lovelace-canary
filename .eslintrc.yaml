@@ -35,3 +35,11 @@ rules:
           group: "internal"
       alphabetize:
         order: "asc"
+overrides:
+  - files: ["scripts/**/*.cjs"]
+    env:
+      node: true
+    rules:
+      "@typescript-eslint/no-var-requires": "off"
+      # Playwright is installed outside the project (see the script header).
+      import/no-unresolved: ["warn", { ignore: ["^playwright$"] }]
