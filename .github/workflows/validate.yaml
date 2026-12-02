@@ -22,3 +22,6 @@ jobs:
         uses: hacs/action@22.5.0
         with:
           category: plugin
+          # Repository settings on this fork, not code: it has no topics and
+          # issues are disabled (GitHub's default for forks).
+          ignore: "topics issues"
